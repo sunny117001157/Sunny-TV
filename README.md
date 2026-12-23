@@ -2,6 +2,8 @@
 
 兼容 TVBox 接口的电视 / 手机观影软件。
 
+仓库：<https://github.com/sunny117001157/YangguangTV>  ·  安装包：<https://github.com/sunny117001157/YangguangTV/releases>
+
 > 阳光TV 本身是“空壳”播放器：**不内置任何内容源、不提供源市场**。填入一个 TVBox 接口（配置地址）后，即可浏览、搜索、播放该接口提供的内容。
 
 ## 功能
