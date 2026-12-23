@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 手机端界面文案（简体中文） -->
+    <string name="m_tab_recommend">推荐</string>
+    <string name="m_nav_home">首页</string>
+    <string name="m_nav_search">搜索</string>
+    <string name="m_nav_live">直播</string>
+    <string name="m_nav_mine">我的</string>
+    <string name="m_back">返回</string>
+
+    <string name="m_loading">加载中…</string>
+    <string name="m_no_more">没有更多了</string>
+    <string name="m_empty_no_config">还没有配置接口</string>
+    <string name="m_empty_no_config_sub">请先在设置中添加 TVBox 接口地址，之后即可浏览和播放内容。</string>
+    <string name="m_action_add_api">添加接口</string>
+    <string name="m_error_title">加载失败</string>
+    <string name="m_action_retry">重试</string>
+    <string name="m_empty_category">这个分类暂时没有内容</string>
+    <string name="m_empty_recommend">当前站点没有推荐内容，可以切换站点或进入分类查看</string>
+    <string name="m_empty_search">没有找到相关内容</string>
+    <string name="m_empty_site">这个站点没有可显示的内容</string>
+    <string name="m_no_play_url">这个条目没有可播放的地址</string>
+
+    <string name="m_search_hint">搜索影片</string>
+    <string name="m_action_search">搜索</string>
+    <string name="m_search_empty_input">请输入搜索内容</string>
+    <string name="m_search_history">搜索历史</string>
+    <string name="m_action_clear">清空</string>
+    <string name="m_search_history_cleared">已清空搜索历史</string>
+    <string name="m_searching">正在搜索 %1$d/%2$d 个站点</string>
+    <string name="m_search_done">搜索完成，共 %1$d 条结果</string>
+    <string name="m_search_no_site">当前接口没有可搜索的站点</string>
+    <string name="m_search_folder_empty">这个目录是空的</string>
+
+    <string name="m_switch_site">切换站点</string>
+    <string name="m_site_not_ready">接口尚未加载完成</string>
+    <string name="m_site_none">当前接口没有可切换的站点</string>
+    <string name="m_filter">筛选</string>
+    <string name="m_filter_title">筛选</string>
+    <string name="m_filter_all">全部</string>
+    <string name="m_filter_reset">重置</string>
+    <string name="m_filter_done">完成</string>
+    <string name="m_filter_selected">已选择 %1$d 项筛选</string>
+    <string name="m_filter_none">当前分类支持筛选</string>
+
+    <string name="m_detail_title">详情</string>
+    <string name="m_action_play">播放</string>
+    <string name="m_action_continue">继续播放 %1$s</string>
+    <string name="m_action_collect">收藏</string>
+    <string name="m_action_uncollect">取消收藏</string>
+    <string name="m_collect_added">已加入收藏夹</string>
+    <string name="m_collect_removed">已从收藏夹移除</string>
+    <string name="m_lines">线路</string>
+    <string name="m_episodes">选集</string>
+    <string name="m_sort_reverse">倒序</string>
+    <string name="m_sort_forward">正序</string>
+    <string name="m_empty_episodes">这个站点没有提供可播放的剧集</string>
+    <string name="m_empty_detail">没有获取到影片详情</string>
+    <string name="m_action_search_other">搜索其他来源</string>
+
+    <string name="m_mine_title">我的</string>
+    <string name="m_mine_history">观看历史</string>
+    <string name="m_mine_collect">我的收藏</string>
+    <string name="m_mine_settings">接口设置</string>
+    <string name="m_mine_about">关于</string>
+
+    <string name="m_history_title">观看历史</string>
+    <string name="m_collect_title">我的收藏</string>
+    <string name="m_record_empty_history">还没有观看记录</string>
+    <string name="m_record_empty_collect">还没有收藏内容</string>
+    <string name="m_action_delete">删除</string>
+    <string name="m_action_done">完成</string>
+    <string name="m_delete_tip">点击条目即可删除</string>
+    <string name="m_confirm_clear">确定清空全部记录吗？</string>
+    <string name="m_confirm_clear_cache">确定清除缓存吗？清除后需要重新加载接口和爬虫。</string>
+    <string name="m_action_confirm">确定</string>
+    <string name="m_action_cancel">取消</string>
+    <string name="m_action_ok">知道了</string>
+    <string name="m_last_watched">上次看到 %1$s</string>
+    <string name="m_source_label">来源：%1$s</string>
+    <string name="m_source_unknown">未知站点</string>
+
+    <string name="m_settings_title">设置</string>
+    <string name="m_settings_api_header">点播接口</string>
+    <string name="m_settings_api_label">接口地址</string>
+    <string name="m_settings_api_hint">输入 TVBox 接口地址</string>
+    <string name="m_settings_api_save">保存</string>
+    <string name="m_settings_api_history">接口历史</string>
+    <string name="m_settings_api_history_empty">暂无接口历史</string>
+    <string name="m_settings_api_line">线路切换</string>
+    <string name="m_settings_api_line_empty">线路列表为空</string>
+    <string name="m_settings_live_header">直播接口</string>
+    <string name="m_settings_live_label">直播接口地址</string>
+    <string name="m_settings_live_hint">留空则使用点播接口</string>
+    <string name="m_settings_live_save">保存</string>
+    <string name="m_settings_play_header">播放</string>
+    <string name="m_settings_scale">画面比例</string>
+    <string name="m_settings_ui_header">界面</string>
+    <string name="m_settings_ui_mode">界面模式</string>
+    <string name="m_mode_auto">自动识别</string>
+    <string name="m_mode_tv">电视</string>
+    <string name="m_mode_mobile">手机</string>
+    <string name="m_settings_other_header">其他</string>
+    <string name="m_settings_clear_cache">清除缓存</string>
+    <string name="m_settings_about">关于</string>
+    <string name="m_api_empty">接口地址不能为空</string>
+    <string name="m_api_saved">接口已保存，正在重新加载</string>
+    <string name="m_api_unchanged">接口地址没有变化</string>
+    <string name="m_live_saved">直播接口已保存</string>
+    <string name="m_mode_changed">界面模式已切换，正在重新启动</string>
+    <string name="m_cache_clearing">正在清除缓存…</string>
+    <string name="m_cache_cleared">缓存已清除，正在重新启动</string>
+
+    <string name="m_about_title">关于阳光TV</string>
+    <string name="m_about_footer">本应用不内置任何内容源，所有内容都来自你自行配置的第三方接口。</string>
+    <string name="m_about_message">阳光TV v%1$s\n\n一款兼容 TVBox 接口的开源播放器，支持点播和直播。\n\n本应用不内置任何内容源、接口地址或示例站点，所有内容都来自你自行配置的第三方接口。\n\n本项目基于 TVBoxOS 等开源项目修改，遵循 GNU Affero General Public License v3.0（AGPL-3.0）许可协议。</string>
+</resources>

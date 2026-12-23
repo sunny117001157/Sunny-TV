@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 手机端尺寸（全部使用 dp / sp，不使用电视端的 mm 单位） -->
+    <dimen name="m_touch_min">44dp</dimen>
+    <dimen name="m_space_xs">4dp</dimen>
+    <dimen name="m_space_s">8dp</dimen>
+    <dimen name="m_space_m">12dp</dimen>
+    <dimen name="m_space_l">16dp</dimen>
+    <dimen name="m_radius">10dp</dimen>
+    <dimen name="m_radius_l">16dp</dimen>
+    <dimen name="m_topbar_h">56dp</dimen>
+    <dimen name="m_tab_h">44dp</dimen>
+    <dimen name="m_nav_h">56dp</dimen>
+    <dimen name="m_text_title">18sp</dimen>
+    <dimen name="m_text_body">15sp</dimen>
+    <dimen name="m_text_small">13sp</dimen>
+    <dimen name="m_text_tiny">11sp</dimen>
+    <dimen name="m_poster_fallback_h">160dp</dimen>
+    <dimen name="m_detail_poster_w">110dp</dimen>
+    <dimen name="m_detail_poster_h">165dp</dimen>
+    <dimen name="m_record_poster_w">72dp</dimen>
+    <dimen name="m_record_poster_h">96dp</dimen>
+</resources>

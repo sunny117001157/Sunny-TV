@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 手机端界面用色（品牌色复用 sun_*） -->
+    <color name="m_chip_bg">#232A35</color>
+    <color name="m_input_bg">#151A21</color>
+    <color name="m_text_on_primary">#1F1400</color>
+    <color name="m_text_hint">#80FFFFFF</color>
+    <color name="m_badge_bg">#B3000000</color>
+    <color name="m_sheet_bg">#1B2029</color>
+    <color name="m_handle">#40FFFFFF</color>
+    <color name="m_error">#FF8A80</color>
+    <color name="m_mask">#99000000</color>
+</resources>

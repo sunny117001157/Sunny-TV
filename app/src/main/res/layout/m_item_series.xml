@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/m_tv_series"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/m_touch_min"
+    android:layout_margin="@dimen/m_space_xs"
+    android:background="@drawable/m_bg_chip"
+    android:clickable="true"
+    android:ellipsize="middle"
+    android:focusable="true"
+    android:gravity="center"
+    android:paddingStart="@dimen/m_space_s"
+    android:paddingEnd="@dimen/m_space_s"
+    android:singleLine="true"
+    android:textColor="@color/sun_text"
+    android:textSize="@dimen/m_text_small" />

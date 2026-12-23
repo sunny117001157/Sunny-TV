@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/m_space_l"
+    android:paddingEnd="@dimen/m_space_l">
+
+    <ImageView
+        android:id="@+id/m_iv_row_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:contentDescription="@null"
+        android:src="@drawable/m_ic_info"
+        android:visibility="gone"
+        app:tint="@color/sun_primary" />
+
+    <TextView
+        android:id="@+id/m_tv_row_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/m_space_m"
+        android:textColor="@color/sun_text"
+        android:textSize="@dimen/m_text_body" />
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/m_tv_row_value"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="middle"
+        android:maxLines="1"
+        android:maxWidth="160dp"
+        android:textColor="@color/sun_text_secondary"
+        android:textSize="@dimen/m_text_small"
+        android:visibility="gone" />
+
+    <ImageView
+        android:id="@+id/m_iv_row_arrow"
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:layout_marginStart="@dimen/m_space_xs"
+        android:contentDescription="@null"
+        android:src="@drawable/m_ic_arrow_right"
+        app:tint="@color/sun_text_secondary" />
+</LinearLayout>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sun_bg"
+    android:orientation="vertical">
+
+    <!-- 顶栏：logo + 应用名 + 当前站点 + 搜索 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/m_topbar_h"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/m_space_m"
+        android:paddingEnd="@dimen/m_space_s">
+
+        <ImageView
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:contentDescription="@null"
+            android:src="@drawable/logo_sun" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/m_space_s"
+            android:text="@string/app_name"
+            android:textColor="@color/sun_text"
+            android:textSize="@dimen/m_text_title"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:id="@+id/m_btn_site"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_touch_min"
+            android:layout_marginStart="@dimen/m_space_s"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minWidth="@dimen/m_touch_min"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/m_space_s"
+            android:paddingEnd="@dimen/m_space_xs">
+
+            <TextView
+                android:id="@+id/m_tv_site"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:maxWidth="120dp"
+                android:textColor="@color/sun_text_secondary"
+                android:textSize="14sp" />
+
+            <ImageView
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="2dp"
+                android:contentDescription="@null"
+                android:src="@drawable/m_ic_arrow_down"
+                app:tint="@color/sun_text_secondary" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageView
+            android:id="@+id/m_btn_search"
+            android:layout_width="@dimen/m_touch_min"
+            android:layout_height="@dimen/m_touch_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="@string/m_action_search"
+            android:focusable="true"
+            android:padding="10dp"
+            android:src="@drawable/m_ic_search"
+            app:tint="@color/sun_text" />
+    </LinearLayout>
+
+    <!-- 分类标签 -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/m_rv_tabs"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/m_tab_h"
+        android:clipToPadding="false"
+        android:paddingStart="@dimen/m_space_s"
+        android:paddingEnd="@dimen/m_space_s"
+        android:scrollbars="none" />
+
+    <!-- 筛选入口（当前分类带 filters 时显示） -->
+    <LinearLayout
+        android:id="@+id/m_filter_bar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/m_touch_min"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/m_space_l"
+        android:paddingEnd="@dimen/m_space_m"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/m_tv_filter_summary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/sun_text_secondary"
+            android:textSize="@dimen/m_text_small" />
+
+        <TextView
+            android:id="@+id/m_btn_filter"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_touch_min"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minWidth="@dimen/m_touch_min"
+            android:paddingStart="@dimen/m_space_m"
+            android:paddingEnd="@dimen/m_space_m"
+            android:text="@string/m_filter"
+            android:textColor="@color/sun_primary"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/m_swipe"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/m_rv_content"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingStart="@dimen/m_space_s"
+                android:paddingEnd="@dimen/m_space_s"
+                android:paddingBottom="@dimen/m_space_m"
+                android:scrollbars="none" />
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+        <include layout="@layout/m_view_state" />
+    </FrameLayout>
+
+    <!-- 底部导航（4 项由代码填充） -->
+    <LinearLayout
+        android:id="@+id/m_bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/m_nav_h"
+        android:background="@color/sun_card"
+        android:orientation="horizontal" />
+</LinearLayout>

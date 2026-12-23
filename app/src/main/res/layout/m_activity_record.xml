@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sun_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/m_topbar_h"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/m_space_s"
+        android:paddingEnd="@dimen/m_space_s">
+
+        <ImageView
+            android:id="@+id/m_btn_back"
+            android:layout_width="@dimen/m_touch_min"
+            android:layout_height="@dimen/m_touch_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="@string/m_back"
+            android:focusable="true"
+            android:padding="10dp"
+            android:src="@drawable/m_ic_back"
+            app:tint="@color/sun_text" />
+
+        <TextView
+            android:id="@+id/m_tv_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/m_space_xs"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/sun_text"
+            android:textSize="@dimen/m_text_title"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/m_btn_mode"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_touch_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minWidth="@dimen/m_touch_min"
+            android:paddingStart="@dimen/m_space_m"
+            android:paddingEnd="@dimen/m_space_m"
+            android:text="@string/m_action_delete"
+            android:textColor="@color/sun_primary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/m_btn_clear"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_touch_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minWidth="@dimen/m_touch_min"
+            android:paddingStart="@dimen/m_space_m"
+            android:paddingEnd="@dimen/m_space_m"
+            android:text="@string/m_action_clear"
+            android:textColor="@color/m_error"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/m_tv_tip"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/m_space_l"
+        android:paddingTop="@dimen/m_space_xs"
+        android:paddingEnd="@dimen/m_space_l"
+        android:paddingBottom="@dimen/m_space_xs"
+        android:text="@string/m_delete_tip"
+        android:textColor="@color/sun_primary"
+        android:textSize="@dimen/m_text_small"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/m_rv_record"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scrollbars="none" />
+
+        <include layout="@layout/m_view_state" />
+    </FrameLayout>
+</LinearLayout>

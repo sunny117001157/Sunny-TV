@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/m_state_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sun_bg"
+    android:clickable="true"
+    android:focusable="true"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:id="@+id/m_state_loading"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <ProgressBar
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:indeterminate="true"
+            android:indeterminateTint="@color/sun_primary" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_space_m"
+            android:text="@string/m_loading"
+            android:textColor="@color/sun_text_secondary"
+            android:textSize="@dimen/m_text_small" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/m_state_empty"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="72dp"
+            android:layout_height="72dp"
+            android:contentDescription="@null"
+            android:src="@drawable/logo_sun" />
+
+        <TextView
+            android:id="@+id/m_tv_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_space_l"
+            android:gravity="center"
+            android:textColor="@color/sun_text"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/m_tv_empty_sub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_space_s"
+            android:gravity="center"
+            android:textColor="@color/sun_text_secondary"
+            android:textSize="@dimen/m_text_small"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/m_btn_empty_action"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_touch_min"
+            android:layout_marginTop="@dimen/m_space_l"
+            android:background="@drawable/m_bg_button_primary"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minWidth="120dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:textColor="@color/m_text_on_primary"
+            android:textSize="@dimen/m_text_body"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/m_btn_empty_action2"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_touch_min"
+            android:layout_marginTop="@dimen/m_space_s"
+            android:background="@drawable/m_bg_button_ghost"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minWidth="120dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:textColor="@color/sun_primary"
+            android:textSize="@dimen/m_text_body"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/m_state_error"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/m_tv_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/m_error"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/m_btn_retry"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/m_touch_min"
+            android:layout_marginTop="@dimen/m_space_l"
+            android:background="@drawable/m_bg_button_primary"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minWidth="120dp"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:text="@string/m_action_retry"
+            android:textColor="@color/m_text_on_primary"
+            android:textSize="@dimen/m_text_body" />
+    </LinearLayout>
+</FrameLayout>

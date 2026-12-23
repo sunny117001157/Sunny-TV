@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/sun_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/m_topbar_h"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/m_space_s"
+        android:paddingEnd="@dimen/m_space_m">
+
+        <ImageView
+            android:id="@+id/m_btn_back"
+            android:layout_width="@dimen/m_touch_min"
+            android:layout_height="@dimen/m_touch_min"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:contentDescription="@string/m_back"
+            android:focusable="true"
+            android:padding="10dp"
+            android:src="@drawable/m_ic_back"
+            app:tint="@color/sun_text" />
+
+        <TextView
+            android:id="@+id/m_tv_bar_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/m_space_xs"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="@string/m_detail_title"
+            android:textColor="@color/sun_text"
+            android:textSize="@dimen/m_text_title"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/m_scroll"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/m_space_m">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:id="@+id/m_iv_poster"
+                        android:layout_width="@dimen/m_detail_poster_w"
+                        android:layout_height="@dimen/m_detail_poster_h"
+                        android:background="@color/sun_card"
+                        android:contentDescription="@null"
+                        android:scaleType="centerCrop" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/m_space_m"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/m_tv_title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:ellipsize="end"
+                            android:maxLines="3"
+                            android:textColor="@color/sun_text"
+                            android:textSize="@dimen/m_text_title"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/m_tv_meta"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp"
+                            android:textColor="@color/sun_text_secondary"
+                            android:textSize="@dimen/m_text_small"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/m_tv_people"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/m_space_xs"
+                            android:ellipsize="end"
+                            android:maxLines="3"
+                            android:textColor="@color/sun_text_secondary"
+                            android:textSize="@dimen/m_text_small"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/m_tv_source"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="@dimen/m_space_xs"
+                            android:ellipsize="end"
+                            android:maxLines="1"
+                            android:textColor="@color/sun_primary"
+                            android:textSize="@dimen/m_text_tiny"
+                            android:visibility="gone" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/m_btn_play"
+                                android:layout_width="0dp"
+                                android:layout_height="@dimen/m_touch_min"
+                                android:layout_weight="1"
+                                android:background="@drawable/m_bg_button_primary"
+                                android:clickable="true"
+                                android:ellipsize="end"
+                                android:focusable="true"
+                                android:gravity="center"
+                                android:maxLines="1"
+                                android:paddingStart="@dimen/m_space_s"
+                                android:paddingEnd="@dimen/m_space_s"
+                                android:text="@string/m_action_play"
+                                android:textColor="@color/m_text_on_primary"
+                                android:textSize="@dimen/m_text_body" />
+
+                            <TextView
+                                android:id="@+id/m_btn_collect"
+                                android:layout_width="wrap_content"
+                                android:layout_height="@dimen/m_touch_min"
+                                android:layout_marginStart="@dimen/m_space_s"
+                                android:background="@drawable/m_bg_button_ghost"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:gravity="center"
+                                android:minWidth="88dp"
+                                android:paddingStart="@dimen/m_space_m"
+                                android:paddingEnd="@dimen/m_space_m"
+                                android:text="@string/m_action_collect"
+                                android:textColor="@color/sun_primary"
+                                android:textSize="14sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/m_tv_desc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/m_space_m"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:ellipsize="end"
+                    android:focusable="true"
+                    android:lineSpacingExtra="3dp"
+                    android:maxLines="3"
+                    android:textColor="@color/sun_text_secondary"
+                    android:textSize="14sp"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/m_tv_lines_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/m_space_l"
+                    android:text="@string/m_lines"
+                    android:textColor="@color/sun_primary"
+                    android:textSize="@dimen/m_text_small"
+                    android:textStyle="bold" />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/m_rv_flags"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/m_touch_min"
+                    android:layout_marginTop="@dimen/m_space_xs"
+                    android:scrollbars="none" />
+
+                <LinearLayout
+                    android:id="@+id/m_ll_episodes_header"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/m_space_m"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/m_episodes"
+                        android:textColor="@color/sun_primary"
+                        android:textSize="@dimen/m_text_small"
+                        android:textStyle="bold" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="1dp"
+                        android:layout_weight="1" />
+
+                    <TextView
+                        android:id="@+id/m_btn_reverse"
+                        android:layout_width="wrap_content"
+                        android:layout_height="@dimen/m_touch_min"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:gravity="center"
+                        android:minWidth="@dimen/m_touch_min"
+                        android:paddingStart="@dimen/m_space_m"
+                        android:paddingEnd="@dimen/m_space_m"
+                        android:text="@string/m_sort_reverse"
+                        android:textColor="@color/sun_text_secondary"
+                        android:textSize="@dimen/m_text_small" />
+                </LinearLayout>
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/m_rv_series"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/m_space_xs"
+                    android:nestedScrollingEnabled="false"
+                    android:scrollbars="none" />
+
+                <TextView
+                    android:id="@+id/m_tv_empty_series"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/m_space_l"
+                    android:gravity="center"
+                    android:text="@string/m_empty_episodes"
+                    android:textColor="@color/sun_text_secondary"
+                    android:textSize="@dimen/m_text_small"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <include layout="@layout/m_view_state" />
+    </FrameLayout>
+</LinearLayout>

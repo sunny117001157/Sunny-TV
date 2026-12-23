@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:padding="@dimen/m_space_m">
+
+    <ImageView
+        android:id="@+id/m_iv_record"
+        android:layout_width="@dimen/m_record_poster_w"
+        android:layout_height="@dimen/m_record_poster_h"
+        android:background="@color/sun_card"
+        android:contentDescription="@null"
+        android:scaleType="centerCrop" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/m_space_m"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/m_tv_record_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="@color/sun_text"
+            android:textSize="@dimen/m_text_body" />
+
+        <TextView
+            android:id="@+id/m_tv_record_sub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_space_xs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/sun_text_secondary"
+            android:textSize="@dimen/m_text_small"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/m_tv_record_source"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/m_space_xs"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="@color/sun_primary"
+            android:textSize="@dimen/m_text_tiny"
+            android:visibility="gone" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/m_iv_record_delete"
+        android:layout_width="@dimen/m_touch_min"
+        android:layout_height="@dimen/m_touch_min"
+        android:contentDescription="@string/m_action_delete"
+        android:padding="10dp"
+        android:src="@drawable/m_ic_delete"
+        android:visibility="gone"
+        app:tint="@color/m_error" />
+</LinearLayout>
